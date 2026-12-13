@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="SmartCampusParking" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="App">
+				<Option output="bin/App/SmartCampusParking" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/App/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Tests">
+				<Option output="bin/Tests/SmartCampusParkingTests" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/Tests/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-std=c++17" />
+			<Add option="-Wall" />
+			<Add option="-DMINGW_HAS_SECURE_API=1" />
+		</Compiler>
+		<Unit filename="controllers/AppContext.cpp" />
+		<Unit filename="controllers/AppContext.h" />
+		<Unit filename="controllers/AppealController.cpp" />
+		<Unit filename="controllers/AppealController.h" />
+		<Unit filename="controllers/AuthController.cpp" />
+		<Unit filename="controllers/AuthController.h" />
+		<Unit filename="controllers/GateController.cpp" />
+		<Unit filename="controllers/GateController.h" />
+		<Unit filename="controllers/NotificationController.cpp" />
+		<Unit filename="controllers/NotificationController.h" />
+		<Unit filename="controllers/ParkingAreaController.cpp" />
+		<Unit filename="controllers/ParkingAreaController.h" />
+		<Unit filename="controllers/PermitController.cpp" />
+		<Unit filename="controllers/PermitController.h" />
+		<Unit filename="controllers/ReportController.cpp" />
+		<Unit filename="controllers/ReportController.h" />
+		<Unit filename="controllers/VehicleController.cpp" />
+		<Unit filename="controllers/VehicleController.h" />
+		<Unit filename="controllers/ViolationController.cpp" />
+		<Unit filename="controllers/ViolationController.h" />
+		<Unit filename="main.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="models/Appeal.cpp" />
+		<Unit filename="models/Appeal.h" />
+		<Unit filename="models/AppealOfficer.cpp" />
+		<Unit filename="models/AppealOfficer.h" />
+		<Unit filename="models/Driver.cpp" />
+		<Unit filename="models/Driver.h" />
+		<Unit filename="models/ITAdministrator.cpp" />
+		<Unit filename="models/ITAdministrator.h" />
+		<Unit filename="models/Notification.cpp" />
+		<Unit filename="models/Notification.h" />
+		<Unit filename="models/OccupancyRecord.cpp" />
+		<Unit filename="models/OccupancyRecord.h" />
+		<Unit filename="models/ParkingAdministrator.cpp" />
+		<Unit filename="models/ParkingAdministrator.h" />
+		<Unit filename="models/ParkingArea.cpp" />
+		<Unit filename="models/ParkingArea.h" />
+		<Unit filename="models/Permit.cpp" />
+		<Unit filename="models/Permit.h" />
+		<Unit filename="models/SecurityOfficer.cpp" />
+		<Unit filename="models/SecurityOfficer.h" />
+		<Unit filename="models/UniversityManagement.cpp" />
+		<Unit filename="models/UniversityManagement.h" />
+		<Unit filename="models/User.cpp" />
+		<Unit filename="models/User.h" />
+		<Unit filename="models/Vehicle.cpp" />
+		<Unit filename="models/Vehicle.h" />
+		<Unit filename="models/Violation.cpp" />
+		<Unit filename="models/Violation.h" />
+		<Unit filename="models/ViolationType.cpp" />
+		<Unit filename="models/ViolationType.h" />
+		<Unit filename="models/WaitingListEntry.cpp" />
+		<Unit filename="models/WaitingListEntry.h" />
+		<Unit filename="models/WaitingListManager.cpp" />
+		<Unit filename="models/WaitingListManager.h" />
+		<Unit filename="services/IdentityService.cpp" />
+		<Unit filename="services/IdentityService.h" />
+		<Unit filename="storage/DataStore.cpp" />
+		<Unit filename="storage/DataStore.h" />
+		<Unit filename="tests/TestSystem.h">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/doctest.h">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/test_auth.cpp">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/test_main.cpp">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/test_reports_storage.cpp">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/test_vehicles_permits.cpp">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/test_violations_appeals.cpp">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="tests/test_waiting_list.cpp">
+			<Option target="Tests" />
+		</Unit>
+		<Unit filename="utils/CsvUtils.cpp" />
+		<Unit filename="utils/CsvUtils.h" />
+		<Unit filename="utils/DateUtils.cpp" />
+		<Unit filename="utils/DateUtils.h" />
+		<Unit filename="utils/Result.h" />
+		<Unit filename="views/Input.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/Input.h">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/MainMenu.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/MainMenu.h">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/ParkingView.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/ParkingView.h">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/PermitView.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/PermitView.h">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/SimulationView.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/SimulationView.h">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/ViolationView.cpp">
+			<Option target="App" />
+		</Unit>
+		<Unit filename="views/ViolationView.h">
+			<Option target="App" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
