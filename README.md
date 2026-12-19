@@ -77,27 +77,11 @@ The parking sensors, the electronic gate and the University Identity System are 
 
 ## Automated tests
 
-There are 36 test cases. They cover every acceptance test in Section 10 (AT-01A to AT-16A). They also test NFR-AVL-02, NFR-SEC-01, CSV save/load and the date helpers. Choose the **Tests** target to run them.
+The `tests` folder has 3 automated tests (doctest), one for each of these acceptance tests from Section 10: AT-01A, AT-01B and AT-04B. Choose the **Tests** target to run them.
 
-## Manual test steps (acceptance tests)
+## Manual tests
 
-| AT | Steps in the app |
-|---|---|
-| AT-01A / 01B | Sign in as 1001 / 1234. Only Student options appear. Then sign in with a wrong password: access is denied. |
-| AT-02A / 02B | As 1001: register a second vehicle, then try a third one, a plate that already exists, and an empty model. |
-| AT-03A | As 1003: My permits > renew the expired permit. As 1001: apply with disability priority but no proof (rejected). |
-| AT-03B | As 2001: Issue a visitor permit for today. Then Test external systems > Gate with that plate gives ALLOW. |
-| AT-04A / 04B | As 2001: Review permit applications > Nour's application > view the proof > reject with a blank reason (blocked), then with a reason. |
-| AT-05A | Test external systems > Sensor update > Lot B, 41 occupied. Then View parking availability shows 9 of 50 free. |
-| AT-06A / 06B / 06C | Gate: ABC-123 gives ALLOW, MNA-456 (expired) gives DENY, an unknown plate gives DENY. Switch the identity system off: sign-in is blocked, the gate still gives ALLOW for ABC-123. |
-| AT-07A / 07B / 08A | As 3001: record a violation for ABC-123 (linked to Ahmed) and for ZZZ-000 (Unregistered Vehicle). Both get the configured fine. |
-| AT-09A | As 2001: change a fine amount. The next violation uses the new amount; older ones keep theirs. |
-| AT-10A / 10B | As 1001: appeal violation #1 (2 days old): accepted. Appeal #2 (12 days old): window closed. |
-| AT-11A / 11B | As 4001: Review appeals. A blank reason is blocked. Accept cancels the fine; reject keeps it. |
-| AT-12A / 13A | As 1001: join Lot A (full): you get place 2 behind Mona (Staff ranks before Student). Lot B (free) is refused. |
-| AT-14A / 14B / 14C | Sensor update Lot A with 29 occupied: Mona gets the offer. Sign in as 1003 > My waiting list > accept. For 14B, send 30 occupied before accepting. For 14C, move the clock 16 minutes. |
-| AT-15A / 15B | Each decision, violation and offer appears in My notifications. Move the clock 7 days with an appeal pending: the Appeals Officer gets a reminder. |
-| AT-16A | Sign in as 2001 or 6001 > View reports. Students do not have this option. |
+The steps for five acceptance tests (AT-01A, AT-04B, AT-06A, AT-07A, AT-12A) are in `docs/Manual Test Script.md`.
 
 ## Team rules
 

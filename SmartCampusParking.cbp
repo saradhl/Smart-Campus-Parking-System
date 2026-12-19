@@ -93,28 +93,13 @@
 		<Unit filename="services/IdentityService.h" />
 		<Unit filename="storage/DataStore.cpp" />
 		<Unit filename="storage/DataStore.h" />
-		<Unit filename="tests/TestSystem.h">
-			<Option target="Tests" />
-		</Unit>
 		<Unit filename="tests/doctest.h">
 			<Option target="Tests" />
 		</Unit>
-		<Unit filename="tests/test_auth.cpp">
+		<Unit filename="tests/test_acceptance.cpp">
 			<Option target="Tests" />
 		</Unit>
 		<Unit filename="tests/test_main.cpp">
-			<Option target="Tests" />
-		</Unit>
-		<Unit filename="tests/test_reports_storage.cpp">
-			<Option target="Tests" />
-		</Unit>
-		<Unit filename="tests/test_vehicles_permits.cpp">
-			<Option target="Tests" />
-		</Unit>
-		<Unit filename="tests/test_violations_appeals.cpp">
-			<Option target="Tests" />
-		</Unit>
-		<Unit filename="tests/test_waiting_list.cpp">
 			<Option target="Tests" />
 		</Unit>
 		<Unit filename="utils/CsvUtils.cpp" />
